@@ -25,3 +25,4 @@ else:
         print("Models written to models.json")
     except Exception as e:
         print(f"Error listing models: {e}")
+    
